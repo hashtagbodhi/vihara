@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vihara Sanctuary</title>
+<meta name="description" content="Where Samui resets. Sauna at 80°C, herbal steam room, ice bath and Thai massage in a tropical garden in Lamai. Day pass 380 THB, walk in, no booking.">
+<link rel="icon" href="sanctuary/images/favicon.png">
+<link rel="preload" as="image" href="sanctuary/media/sanctuary-film-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;1,6..72,200;1,6..72,300;1,6..72,400&family=Figtree:wght@400;500;600&family=Homemade+Apple&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* Sanctuary palette on the shared Vihara system */
+:root{--bg:#F1EDE2;--bg-2:#E7E2D3;--paper:#FAF8F2;--ink:#26312A;--ink-2:rgba(38,49,42,.68);--ink-3:rgba(38,49,42,.45);--deep:#1C2620;--forest:#26312A;--clay:#7E8C62;--line:rgba(38,49,42,.16);--caption:#E4E9D2;--sage:#A3B08A}
+.body{color:rgba(38,49,42,.78)}
+.backlink{display:inline-flex;align-items:center;gap:8px}
+.backlink svg{width:10px;height:10px}
+
+/* facts row */
+.facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--pad);margin-top:calc(var(--sp)*.55);border-top:1px solid var(--line);padding-top:26px}
+.facts div{display:flex;flex-direction:column;gap:8px}
+.facts b{font-family:var(--display);font-weight:300;font-size:clamp(26px,2.4vw,38px);letter-spacing:-.02em;line-height:1}
+.facts span{font-size:13px;color:var(--ink-2)}
+.intro .acts{display:flex;gap:28px;flex-wrap:wrap}
+
+/* the six */
+.six{padding-top:calc(var(--sp)*.5);padding-bottom:var(--sp)}
+.six .head{grid-column:1/5;grid-row:1;align-self:start;position:sticky;top:110px;display:flex;flex-direction:column;gap:28px}
+.six .cards{grid-column:5/13;grid-row:1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.six .way{aspect-ratio:3/4}
+.six .way:nth-child(even){margin-top:0}
+.six .way:nth-child(3n+2){transform:translateY(8vh)}
+.six .cards{padding-bottom:8vh}
+.six .way .n em{font-style:italic}
+
+/* passes */
+.passes{padding-top:calc(var(--sp)*.4);padding-bottom:var(--sp)}
+.passes .head{grid-column:1/5;grid-row:1;display:flex;flex-direction:column;gap:28px}
+.passes .img{grid-column:1/5;grid-row:2;aspect-ratio:4/5;overflow:hidden;margin-top:48px}
+.passes .list{grid-column:6/13;grid-row:1/3;border-top:1px solid var(--line)}
+.pass{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.pass h3{font-family:var(--display);font-weight:300;font-size:clamp(24px,2.1vw,32px);letter-spacing:-.015em;line-height:1.05}
+.pass .price{font-family:var(--display);font-weight:300;font-size:clamp(30px,2.8vw,44px);letter-spacing:-.02em;line-height:1;text-align:right;white-space:nowrap}
+.pass .price small{font-family:var(--body);font-size:11px;letter-spacing:.08em;color:var(--ink-3);margin-left:6px}
+.pass p{font-size:14px;color:var(--ink-2);max-width:46ch;line-height:1.55}
+.pass .tag{justify-self:end;font-size:11px;letter-spacing:.04em;padding:5px 10px;background:rgba(126,140,98,.16);color:var(--ink);white-space:nowrap}
+.pass.hl{background:linear-gradient(90deg,rgba(163,176,138,.12),rgba(163,176,138,0));padding-left:18px;margin-left:-18px}
+.passes .note{font-size:13px;color:var(--ink-3);padding-top:20px}
+
+/* massage */
+.mass{padding-top:calc(var(--sp)*.4);padding-bottom:var(--sp)}
+.mass .t{grid-column:1/6;grid-row:1;display:flex;flex-direction:column;gap:28px}
+.mass .menu-list{border-top:1px solid var(--line);margin-top:6px}
+.mi{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mi span{display:flex;flex-direction:column;gap:2px}
+.mi small{font-size:12px;color:var(--ink-3)}
+.mi b{font-family:var(--display);font-weight:300;font-size:22px;white-space:nowrap}
+.mass .c1{grid-column:7/10;grid-row:1;aspect-ratio:3/4;margin-top:16vh;position:relative;overflow:hidden;display:block}
+.mass .c2{grid-column:10/13;grid-row:1;aspect-ratio:3/4;position:relative;overflow:hidden;display:block}
+.btn-solid{display:inline-flex;align-self:flex-start;padding:14px 20px;background:var(--forest);color:var(--white);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;transition:background .4s}
+.btn-solid:hover{background:var(--clay)}
+
+/* café collage */
+.cafe{padding-top:calc(var(--sp)*.4);padding-bottom:var(--sp)}
+.cafe .a{grid-column:1/5;grid-row:1/3;aspect-ratio:3/4;overflow:hidden}
+.cafe .b{grid-column:5/8;grid-row:1;aspect-ratio:4/5;overflow:hidden;margin-top:22vh}
+.cafe .d{grid-column:10/13;grid-row:1;aspect-ratio:4/5;overflow:hidden;width:70%;justify-self:end}
+.cafe .txt{grid-column:9/13;grid-row:2;align-self:end;display:flex;flex-direction:column;gap:26px}
+
+/* reviews */
+.revs{padding-top:calc(var(--sp)*.4);padding-bottom:var(--sp)}
+.revs .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.revs .stars{font-size:13px;color:var(--ink-2);margin-top:14px;display:flex;gap:10px;align-items:center}
+.revs .stars i{font-style:normal;color:var(--forest);letter-spacing:.15em}
+.revs .nav{display:flex;gap:8px}
+.revs .nav button{width:44px;height:44px;display:grid;place-items:center;background:rgba(38,49,42,.08);transition:background .4s,color .4s}
+.revs .nav button:hover{background:var(--forest);color:var(--white)}
+.revs .nav svg{width:12px;height:12px}
+.track{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad);cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.rev{flex:0 0 min(440px,82vw);scroll-snap-align:start;background:var(--paper);padding:34px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:36px;min-height:340px}
+.rev p{font-family:var(--display);font-weight:300;font-style:italic;font-size:clamp(21px,1.7vw,25px);line-height:1.28;letter-spacing:-.01em}
+.rev .who{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.rev .who i{font-style:normal;color:var(--forest);letter-spacing:.12em}
+
+/* find us */
+.find{padding-top:calc(var(--sp)*.4);padding-bottom:var(--sp)}
+.find .head{grid-column:1/6;grid-row:1}
+.find .steps{grid-column:1/6;grid-row:2;margin-top:44px;border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:20px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
+.step sup{font-size:11px;color:var(--ink-3);padding-top:6px}
+.find .info{grid-column:1/6;grid-row:3;margin-top:32px;display:flex;flex-direction:column;gap:22px}
+.find .im1{grid-column:7/13;grid-row:1/4;aspect-ratio:4/5;overflow:hidden;position:relative}
+.find .im1 .badge{position:absolute;left:18px;bottom:18px;z-index:2;background:var(--paper);padding:14px 16px;font-size:13px;line-height:1.45;max-width:260px}
+.find .im1 .badge b{display:block;font-family:var(--display);font-weight:300;font-size:22px;margin-bottom:2px}
+
+.cta .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.cta .btn.ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.6)}
+.cta .btn.ghost:hover{background:var(--white);color:var(--ink)}
+
+@media (max-width:900px){
+  .facts{grid-template-columns:1fr 1fr;row-gap:24px}
+  .six .head{position:static}
+  .six .cards{grid-template-columns:1fr 1fr;padding-bottom:0}
+  .six .way:nth-child(3n+2){transform:none}
+  .six .way{aspect-ratio:4/5}
+  .passes .img{display:none}
+  .pass{grid-template-columns:1fr auto}
+  .pass.hl{padding-left:12px;margin-left:-12px}
+  .mass .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .mass .grid>.t{grid-column:1/-1!important;margin-bottom:24px}
+  .mass .grid>.c1{grid-column:1/2!important}
+  .mass .grid>.c2{grid-column:2/3!important}
+  .cafe .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .cafe .grid>.txt{grid-column:1/-1!important;order:1;margin-bottom:24px}
+  .cafe .grid>.a{grid-column:1/-1!important;order:3;aspect-ratio:4/5}
+  .cafe .grid>.b{grid-column:1/2!important;order:2;aspect-ratio:1/1}
+  .cafe .grid>.d{grid-column:2/3!important;order:2;width:100%!important;aspect-ratio:1/1}
+  .cafe [data-speed]{transform:none!important}
+  .revs .top{flex-direction:column;align-items:flex-start}
+  .rev{min-height:300px;padding:28px 24px}
+  .find .im1{aspect-ratio:4/5}
+  .hdr .backlink span{display:none}
+}
+</style>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><div class="in"><img src="sanctuary/images/vihara-wordmark-dark.png" alt=""><div class="bar"><i id="lbar"></i></div><span class="pct" id="lpct">0%</span></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <div class="l">
+    <button class="burger anim" id="openMenu" aria-label="Open menu"><b></b>Menu</button>
+    <span class="sep anim hide-m"></span>
+    <a class="anim hide-m" href="#six">The six</a>
+    <a class="anim hide-m" href="#passes">Passes</a>
+    <a class="anim hide-m" href="#massage">Massage</a>
+    <a class="anim hide-m" href="#find">Find us</a>
+  </div>
+  <a href="#top" class="logo anim" aria-label="Vihara Sanctuary, back to top">
+    <img class="wt" src="sanctuary/images/vihara-wordmark-white.png" alt="Vihara Sanctuary">
+    <img class="dk" src="sanctuary/images/vihara-wordmark-dark.png" alt="" aria-hidden="true">
+  </a>
+  <div class="r">
+    <a class="anim hide-m backlink" href="index.html"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M9 5H1M4.5 1.5 1 5l3.5 3.5"/></svg><span>Vihara Studio</span></a>
+    <a class="btn-book anim" href="https://www.fresha.com/book-now/vihara-jkmlxeog/services?lid=2866469&amp;share=true&amp;pId=2771684" target="_blank" rel="noopener">Book massage</a>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="shade" data-close></div>
+  <div class="panel" data-lenis-prevent>
+    <button class="x" data-close aria-label="Close menu"></button>
+    <nav>
+      <a href="#six"><sup>01</sup><span>The six</span></a>
+      <a href="#passes"><sup>02</sup><span>Spa passes</span></a>
+      <a href="#massage"><sup>03</sup><span>Massage</span></a>
+      <a href="#cafe"><sup>04</sup><span>Deffi's Café</span></a>
+      <a href="#reviews"><sup>05</sup><span>Reviews</span></a>
+      <a href="#find"><sup>06</sup><span>Find us</span></a>
+      <a href="#faq"><sup>07</sup><span>Questions</span></a>
+      <a href="index.html"><sup>08</sup><span>Vihara Studio</span></a>
+    </nav>
+    <div class="meta">
+      <span class="eyebrow">Visit</span>
+      <div><span>Lamai, opposite Punch It Gym</span><span>Open 11am to 9pm · closed Tuesdays</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=9.470654317047664,100.04005223468943" target="_blank" rel="noopener">Get directions</a></div>
+      <span class="eyebrow">Contact</span>
+      <div><a href="https://wa.me/66815820315?text=Hi%20Vihara%2C%20I%20have%20a%20question" target="_blank" rel="noopener">WhatsApp +66 81 582 0315</a><a href="tel:+66831398590">Call +66 83 139 8590</a><a href="https://www.instagram.com/vihara_sanctuary/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="stick">
+    <video id="film" playsinline muted loop preload="none" poster="sanctuary/media/sanctuary-film-poster.jpg"></video>
+    <div class="shade"></div>
+    <div class="dim" id="heroDim"></div>
+    <p class="caption" aria-live="off"><span id="cap" class="out"></span></p>
+    <div class="scrollcue"><i></i>Scroll</div>
+    <button class="sound" id="sound" aria-pressed="false"><svg class="spk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11.5 5.5a3.5 3.5 0 0 1 0 5M13.5 3.5a6.5 6.5 0 0 1 0 9" opacity=".6"/></svg><span class="bars"><i></i><i></i><i></i></span><span id="soundLabel">Sound on</span></button>
+  </div>
+</section>
+
+<section class="letter" id="letter">
+  <div class="note">
+    <p><span class="w">Come as you are.</span><span class="w i1">Stay two hours,</span><span class="w i2">or stay until we close.</span></p>
+    <p><span class="w i1">Nobody will move you along.</span></p>
+    <p><span class="w">The garden will do the rest.</span></p>
+    <div class="sig"><span class="w">Vihara<small>The Sanctuary team, Lamai</small></span></div>
+  </div>
+</section>
+
+<section class="world" id="world">
+  <div class="cols">
+    <div class="col" data-col="a">
+      <figure><img src="sanctuary/images/sauna-heat.jpg" alt="Inside the wood-lined Finnish sauna" loading="lazy"></figure>
+      <figure><img src="sanctuary/images/massage-sala.jpg" alt="Massage mats in the open-air sala" loading="lazy"></figure>
+      <figure><img src="sanctuary/images/sala-reading.jpg" alt="A guest reading on cushions under the bamboo roof" loading="lazy"></figure>
+      <figure><img src="sanctuary/images/cafe-drinks.jpg" alt="Fresh drinks served at the café" loading="lazy"></figure>
+    </div>
+    <div class="col" data-col="b">
+      <figure><img src="sanctuary/images/welcome-hero.jpg" alt="The team greeting guests at the garden path" loading="lazy"></figure>
+      <figure><img src="sanctuary/images/green-sala.jpg" alt="Banana leaves around the garden" loading="lazy"></figure>
+      <figure><img src="sanctuary/images/garden-rest.jpg" alt="Loungers on the lawn" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="stick">
+    <p class="say">
+      <span>Some days ask a lot of you.</span>
+      <span>This is your place to arrive,</span>
+      <span><em>and let go.</em></span>
+    </p>
+  </div>
+</section>
+
+<section class="sec intro" id="studio">
+  <div class="grid">
+    <h2 class="h-l" data-lines><span class="ln"><span>Everything a body</span></span><span class="ln"><span>needs to reset,</span></span><span class="ln"><span><em>all in one garden</em></span></span></h2>
+    <div class="txt" data-fade>
+      <p class="body">A sauna at 80°C, a herbal steam room, an ice bath and Thai massage in a tropical garden in Lamai. Towels, lockers and showers included. Walk in, no booking needed.</p>
+      <div class="acts">
+        <a class="arrow" href="https://www.google.com/maps/dir/?api=1&amp;destination=9.470654317047664,100.04005223468943" target="_blank" rel="noopener"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Get directions</span></a>
+        <a class="arrow" href="https://wa.me/66815820315?text=Hi%20Vihara%2C%20I%20have%20a%20question" target="_blank" rel="noopener"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Ask on WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="facts" data-fade>
+      <div><span>Day pass</span><b>380 THB</b><span>Sauna, steam, ice bath</span></div>
+      <div><span>Open</span><b>11am – 9pm</b><span>Closed Tuesdays</span></div>
+      <div><span>Where</span><b>Lamai</b><span>Opposite Punch It Gym</span></div>
+      <div><span>Booking</span><b>None needed</b><span>Just walk in</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="expand" id="backwards">
+  <div class="stick">
+    <div class="media"><img src="sanctuary/images/garden-wide.jpg" alt="The garden, loungers and plunge pool"></div>
+    <p class="words" data-words>Start in the heat. Take the cold. Let the afternoon go quiet. <em>The quiet afterwards is the best part.</em></p>
+  </div>
+</section>
+
+<section class="sec six" id="six">
+  <div class="grid">
+    <div class="head" data-fade>
+      <h2 class="h-l" data-lines><span class="ln"><span>The six,</span></span><span class="ln"><span><em>one afternoon</em></span></span></h2>
+      <p class="body">Heat, cold, hands, food, rest and green. Take them in any order, as slowly as you like. Tap one to see more.</p>
+    </div>
+    <div class="cards">
+      <button class="way reveal" data-drawer="heat"><img src="sanctuary/images/sauna-heat.jpg" alt="" loading="lazy"><span class="n"><small>01</small>Heat</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="cold"><img src="sanctuary/images/ice-bath-cold.jpg" alt="" loading="lazy" style="object-position:30% 50%"><span class="n"><small>02</small>Cold</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="massage"><img src="sanctuary/images/massage-sala.jpg" alt="" loading="lazy"><span class="n"><small>03</small>Massage</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="nourish"><img src="sanctuary/images/nourishment.jpg" alt="" loading="lazy"><span class="n"><small>04</small>Nourishment</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="still"><img src="sanctuary/images/sala-reading.jpg" alt="" loading="lazy"><span class="n"><small>05</small>Stillness</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="green"><img src="sanctuary/images/green-sala.jpg" alt="" loading="lazy"><span class="n"><small>06</small>Green</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="box reveal"><img src="sanctuary/images/garden-mountain-view.jpg" alt="The garden with the hills rising behind it" loading="lazy" data-parallax>
+    <blockquote data-words><span>“An oasis of peace in the middle of the busy town of Lamai.”</span><em>The best reset.</em><cite>Levi K · Google review ★★★★★</cite></blockquote>
+  </div>
+</section>
+
+<section class="sec passes" id="passes">
+  <div class="grid">
+    <div class="head" data-fade>
+      <h2 class="h-l" data-lines><span class="ln"><span>One visit,</span></span><span class="ln"><span><em>or a rhythm</em></span></span></h2>
+      <p class="body">Every pass includes unlimited use of the sauna, steam room and ice bath, with towel, locker and showers. The research suggests the benefit builds with regularity, which is what the passes are for.</p>
+    </div>
+    <figure class="img reveal" data-speed="-6"><img src="sanctuary/images/sauna-entrance.jpg" alt="The sauna entrance among the flowers" loading="lazy"></figure>
+    <div class="list" data-fade>
+      <div class="pass hl"><h3>Day pass</h3><span class="price">380<small>THB</small></span><p>A full day in the sauna, steam room and ice bath. Walk in any time from 11am.</p><span class="tag">No booking needed</span></div>
+      <div class="pass"><h3>Sanctuary pass</h3><span class="price">2,280<small>THB</small></span><p>10 visits within 3 months, 228 THB a visit. Guests welcome, one visit each.</p><span class="tag">Save 40%</span></div>
+      <div class="pass"><h3>Vihara pass</h3><span class="price">4,000<small>THB</small></span><p>20 visits within 6 months, 200 THB a visit. Guests welcome, one visit each.</p><span class="tag">Save 47%</span></div>
+      <div class="pass"><h3>7 day pass</h3><span class="price">1,500<small>THB</small></span><p>Come as often as you like for seven days. Made for a week on the island. One person.</p><span class="tag">Unlimited</span></div>
+      <div class="pass"><h3>Monthly pass</h3><span class="price">2,900<small>THB</small></span><p>Come as often as you like for thirty days, for anyone settling into a rhythm. One person.</p><span class="tag">Unlimited</span></div>
+      <p class="note">Children under 12 visit free with an adult.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec mass" id="massage">
+  <div class="grid">
+    <div class="t" data-fade>
+      <h2 class="h-l" data-lines><span class="ln"><span>Thai massage</span></span><span class="ln"><span><em>in the garden</em></span></span></h2>
+      <p class="body">Many of our guests come only for this. No spa entry needed. On your own, as a couple, or up to four side by side in the open-air sala, with the birdsong.</p>
+      <div class="menu-list">
+        <div class="mi"><span>Thai massage<small>60 min</small></span><b>550 THB</b></div>
+        <div class="mi"><span>Thai oil massage<small>60 min</small></span><b>650 THB</b></div>
+        <div class="mi"><span>Deep tissue massage<small>60 min</small></span><b>700 THB</b></div>
+        <div class="mi"><span>Head &amp; shoulder massage<small>60 min</small></span><b>550 THB</b></div>
+        <div class="mi"><span>Foot massage<small>60 min</small></span><b>550 THB</b></div>
+        <div class="mi"><span>Thai oil package<small>5 Thai oil massages · 600 THB each</small></span><b>3,000 THB</b></div>
+      </div>
+      <a class="btn-solid" href="https://www.fresha.com/book-now/vihara-jkmlxeog/services?lid=2866469&amp;share=true&amp;pId=2771684" target="_blank" rel="noopener">Book online</a>
+    </div>
+    <a class="c1 imgcard reveal" href="https://www.fresha.com/book-now/vihara-jkmlxeog/services?lid=2866469&amp;share=true&amp;pId=2771684" target="_blank" rel="noopener"><img src="sanctuary/images/massage-garden.jpg" alt="The massage sala among banana leaves" loading="lazy"><span class="ttl">On your own,<br><em>or side by side</em></span><span class="lab"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i>Book a treatment</span></a>
+    <figure class="c2 reveal" data-speed="8"><img src="sanctuary/images/welcome-hero.jpg" alt="Therapists welcoming guests" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="sec cafe" id="cafe">
+  <div class="grid">
+    <figure class="a reveal" data-speed="-5"><img src="sanctuary/images/cafe-bar.jpg" alt="The garden café bar" loading="lazy"></figure>
+    <figure class="b reveal" data-speed="6"><img src="sanctuary/images/nourishment.jpg" alt="A drink being served" loading="lazy"></figure>
+    <figure class="d reveal" data-speed="10"><img src="sanctuary/images/cafe-drinks.jpg" alt="A fresh pineapple drink" loading="lazy"></figure>
+    <div class="txt" data-fade>
+      <h2 class="h-m" data-lines><span class="ln"><span>Deffi's Café,</span></span><span class="ln"><span><em>the garden café</em></span></span></h2>
+      <p class="body">Smoothie bowls, poke bowls, wraps and plates, alongside specialty coffee, teas and cacao, served among the trees. Open to everyone, so you are welcome to visit just for the café, no day pass needed.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec revs" id="reviews">
+  <div class="top">
+    <div>
+      <h2 class="h-l" data-lines><span class="ln"><span>Rated 5.0</span></span><span class="ln"><span><em>on Google</em></span></span></h2>
+      <p class="stars"><i>★★★★★</i>from 163 reviews</p>
+    </div>
+    <div class="nav"><button id="rPrev" aria-label="Previous review"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M9 5H1M4.5 1.5 1 5l3.5 3.5"/></svg></button><button id="rNext" aria-label="Next review"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></button></div>
+  </div>
+  <div class="track" id="track" data-lenis-prevent-horizontal>
+    <article class="rev"><p>“One of the best experiences in my life. Very relaxing environment and top class facilities. Great massages in a tropical scenery.”</p><div class="who"><span>Nik</span><i>★★★★★</i></div></article>
+    <article class="rev"><p>“Absolutely stunning oasis of peace in the middle of the busy town of Lamai. From the massages, the drinks, the saunas and, last but not least, the staff.”</p><div class="who"><span>Levi K</span><i>★★★★★</i></div></article>
+    <article class="rev"><p>“Sauna, steam, ice bath and plunge pool, with delicious food and chilled, quiet relaxation areas. The best reset!”</p><div class="who"><span>Bevin</span><i>★★★★★</i></div></article>
+    <article class="rev"><p>“We've done so many Thai massages but the one here tops them all. Naam is not only a masseuse but more of a therapist.”</p><div class="who"><span>Zak</span><i>★★★★★</i></div></article>
+    <article class="rev"><p>“A place we felt truly tranquil in… spotless and serene by any measure. The açaí bowls are on another level, and the coffee is specialty grade.”</p><div class="who"><span>Ron</span><i>★★★★★</i></div></article>
+    <article class="rev"><p>“The spa vibes were fantastic, and one of the best couples massages we've ever had! Definitely coming back for the ice bath.”</p><div class="who"><span>Sagar</span><i>★★★★★</i></div></article>
+  </div>
+  <a class="arrow" style="margin-top:30px" href="https://www.google.com/maps?cid=165274011083136169" target="_blank" rel="noopener"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Read all reviews on Google</span></a>
+</section>
+
+<section class="sec find" id="find">
+  <div class="grid">
+    <h2 class="h-l head" data-lines><span class="ln"><span>Easier to find</span></span><span class="ln"><span><em>than you'd think</em></span></span></h2>
+    <div class="steps" data-fade>
+      <div class="step"><sup>01</sup><span>Head for Punch It Gym, Lamai.</span></div>
+      <div class="step"><sup>02</sup><span>Cross the road to the Spa Garden Resort entrance.</span></div>
+      <div class="step"><sup>03</sup><span>Follow the garden path to the back, past the bamboo, and you will find us.</span></div>
+    </div>
+    <div class="info" data-fade>
+      <p class="body">Open 11am to 9pm, closed Tuesdays. No booking, walk in and we'll meet you at reception. Questions are answered fastest on WhatsApp, or call +66 83 139 8590, English or Thai.</p>
+      <a class="arrow" href="https://www.google.com/maps/dir/?api=1&amp;destination=9.470654317047664,100.04005223468943" target="_blank" rel="noopener"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Open in Google Maps</span></a>
+    </div>
+    <figure class="im1 reveal"><img src="sanctuary/images/vihara-sign-seating.jpg" alt="The Vihara sign and café seating" loading="lazy"><span class="badge"><b>Lamai, Koh Samui</b>Inside the Spa Garden Resort, opposite Punch It Gym</span></figure>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="grid">
+    <h2 class="h-l head" data-lines><span class="ln"><span>Good to know,</span></span><span class="ln"><span><em>answered</em></span></span></h2>
+    <div class="list" data-fade>
+      <div class="qa"><button>Do I need to book, or can I walk in?<i></i></button><div class="a"><p>No booking is needed, Vihara is walk-in only. Arrive any time between 11am and 9pm (we're closed Tuesdays) and buy your pass at reception.</p></div></div>
+      <div class="qa"><button>What's included in the day pass?<i></i></button><div class="a"><p>Full access to the 80°C Finnish sauna, herbal steam room and ice bath (topped with fresh ice through the day), plus towel, locker and shower access. No treatment purchase required.</p></div></div>
+      <div class="qa"><button>Do I need a day pass to book a massage?<i></i></button><div class="a"><p>No. You're welcome to book a massage without using the facilities, or use the facilities without a massage. Both are available separately.</p></div></div>
+      <div class="qa"><button>Is there a pool or a jacuzzi?<i></i></button><div class="a"><p>There is a dipping pool in the garden for cooling off between rounds, alongside the ice bath. There is no jacuzzi or hot tub.</p></div></div>
+      <div class="qa"><button>Do you have an infrared sauna or a hammam?<i></i></button><div class="a"><p>No. Ours is a traditional Finnish sauna, wood lined and held at 80°C, with a herbal steam room beside it. It is not a Turkish hammam, and if that is what you are after we would rather tell you now than have you make the trip.</p></div></div>
+      <div class="qa"><button>Is Vihara good for recovery after training?<i></i></button><div class="a"><p>Heat, cold and massage are all in one garden, a few minutes from the Lamai gyms, and we are open until 9pm. A common session is the sauna, then the ice bath, then a deep tissue massage in the sala.</p></div></div>
+      <div class="qa"><button>What kind of atmosphere is it?<i></i></button><div class="a"><p>Calm and unhurried. A tropical garden where the focus is rest and recovery rather than a busy social scene. Guests describe it as an oasis of peace, spotless and serene.</p></div></div>
+      <div class="qa"><button>How do I contact you?<i></i></button><div class="a"><p>WhatsApp on +66 81 582 0315 is quickest, for enquiries and massage bookings. Or call +66 83 139 8590, English or Thai.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="stick">
+    <div class="media"><video data-src="sanctuary/media/loop-leaves.mp4" poster="sanctuary/media/still-leaves.jpg" muted loop playsinline preload="none"></video></div>
+    <div class="in">
+      <h2>Walk in, any day but Tuesday.<br><em>We'll meet you at reception.</em></h2>
+      <div class="acts">
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=9.470654317047664,100.04005223468943" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="https://wa.me/66815820315?text=Hi%20Vihara%2C%20I%20have%20a%20question" target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+      <small>Open 11am to 9pm · Day pass 380 THB · Children under 12 free</small>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="foot">
+  <div class="site">
+    <div class="col-a">
+      <span class="eyebrow">Sitemap</span>
+      <div class="sm">
+        <a href="#six"><sup>01</sup><span>The six</span></a>
+        <a href="#passes"><sup>02</sup><span>Passes</span></a>
+        <a href="#massage"><sup>03</sup><span>Massage</span></a>
+        <a href="#cafe"><sup>04</sup><span>Café</span></a>
+        <a href="#reviews"><sup>05</sup><span>Reviews</span></a>
+        <a href="#find"><sup>06</sup><span>Find us</span></a>
+        <a href="#faq"><sup>07</sup><span>Questions</span></a>
+        <a href="index.html"><sup>08</sup><span>Vihara Studio</span></a>
+      </div>
+      <hr>
+      <div class="ct">
+        <div><span class="eyebrow">Visit</span><span>Lamai, Koh Samui</span><span>11am – 9pm</span><span>Closed Tuesdays</span></div>
+        <div><span class="eyebrow">Contact</span><a href="https://wa.me/66815820315" target="_blank" rel="noopener">+66 81 582 0315</a><a href="tel:+66831398590">+66 83 139 8590</a><a href="https://www.instagram.com/vihara_sanctuary/" target="_blank" rel="noopener">Instagram</a></div>
+      </div>
+    </div>
+    <div class="mark">
+      <p>Part of the Vihara family. <a href="index.html" style="text-decoration:underline;text-underline-offset:3px">Built with Vihara Studio.</a></p>
+      <img src="sanctuary/images/vihara-wordmark-dark.png" alt="Vihara Sanctuary" loading="lazy">
+    </div>
+  </div>
+  <div class="bot"><a href="index.html">← Vihara Studio</a><span>© 2026 Vihara Co., Ltd.</span></div>
+</footer>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="shade" data-dclose></div>
+  <div class="panel" role="dialog" aria-modal="true" data-lenis-prevent>
+    <div class="top"><span id="dLabel">The six</span><button data-dclose>Close ×</button></div>
+    <div class="inner" id="dBody"></div>
+  </div>
+</div>
+
+<template id="t-heat"><div class="hero-img"><img src="sanctuary/images/sauna-heat.jpg" alt="" style="object-position:50% 60%"></div><h3><em>Heat</em></h3><h4>The Finnish sauna</h4><p>A Finnish sauna held at 80°C, and a herbal steam room beside it, fragrant with herbs. Warm wood, soft light, and as long as you'd like to stay.</p><h4>Why it's worth it</h4><p>In a controlled trial, people who added a 15-minute sauna after exercise saw more improvement in fitness, blood pressure and cholesterol than those who exercised alone. In a survey of 3,600 sauna users, 83.5% said they slept better afterwards.</p><h4>Included in</h4><p>Every pass, from the 380 THB day pass up.</p><a class="dcta" href="#passes" data-goto="#passes">See the passes</a></template>
+<template id="t-cold"><div class="hero-img"><img src="sanctuary/images/ice-bath-cold.jpg" alt=""></div><h3><em>Cold</em></h3><h4>The ice bath</h4><p>An ice bath, topped with fresh ice through the day. A minute or two is plenty, and the quiet afterwards is the best part. There's a dipping pool in the garden too, for cooling off between rounds.</p><h4>Why it's worth it</h4><p>Trials show cold water after hard effort eases next-day soreness and helps strength return sooner.</p><a class="dcta" href="#passes" data-goto="#passes">See the passes</a></template>
+<template id="t-massage"><div class="hero-img"><img src="sanctuary/images/massage-sala.jpg" alt=""></div><h3><em>Massage</em></h3><h4>In the open-air sala</h4><p>Traditional Thai, oil and deep tissue in an open-air sala. On your own, as a couple, or up to four side by side, with the birdsong. No spa pass needed.</p><h4>From</h4><p>550 THB for 60 minutes.</p><a class="dcta" href="https://www.fresha.com/book-now/vihara-jkmlxeog/services?lid=2866469&amp;share=true&amp;pId=2771684" target="_blank" rel="noopener">Book online</a></template>
+<template id="t-nourish"><div class="hero-img"><img src="sanctuary/images/nourishment.jpg" alt=""></div><h3><em>Nourishment</em></h3><h4>Deffi's Café</h4><p>Smoothies, specialty coffee, bowls and plates from Deffi's Café, served among the trees. Fruit-infused water all day. Open to everyone, no day pass needed.</p><a class="dcta" href="#cafe" data-goto="#cafe">About the café</a></template>
+<template id="t-still"><div class="hero-img"><img src="sanctuary/images/sala-reading.jpg" alt=""></div><h3><em>Stillness</em></h3><h4>Nowhere to be</h4><p>Cushions under a bamboo roof, loungers on the grass, birdsong, and nobody moving you along. Stay two hours or stay until we close.</p><a class="dcta" href="#find" data-goto="#find">Plan your visit</a></template>
+<template id="t-green"><div class="hero-img"><img src="sanctuary/images/green-sala.jpg" alt=""></div><h3><em>Green</em></h3><h4>The garden</h4><p>A tropical garden of coconut palms, banana leaf and flowers in every colour, with the hills rising behind it.</p><h4>Why it's worth it</h4><p>Two hours a week in green space is associated with better health and higher wellbeing.</p><a class="dcta" href="#find" data-goto="#find">Plan your visit</a></template>
+
+<script src="https://unpkg.com/lenis@1.3.19/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>window.VIHARA={film:{large:"sanctuary/media/sanctuary-film-1080.mp4",small:"sanctuary/media/sanctuary-film-720.mp4",poster:"sanctuary/media/sanctuary-film-poster.jpg"},
+cues:[[1.5,6,"Somewhere in Lamai, there's a garden."],[7.5,12,"Some days ask a lot of you."],[13.5,17.5,"Start in the heat."],[19,23,"Take the cold."],[24.5,29,"Let the afternoon go quiet."],[30.5,36,"Where Samui resets."]],
+labels:{heat:"The six · 01",cold:"The six · 02",massage:"The six · 03",nourish:"The six · 04",still:"The six · 05",green:"The six · 06"}};</script>
+<script src="assets/site.js"></script>
+<script>
+(()=>{
+  const t=document.getElementById('track'),step=()=>t.querySelector('.rev').offsetWidth+8;
+  document.getElementById('rNext').onclick=()=>t.scrollBy({left:step(),behavior:'smooth'});
+  document.getElementById('rPrev').onclick=()=>t.scrollBy({left:-step(),behavior:'smooth'});
+  let down=false,x0=0,s0=0;
+  t.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;x0=e.clientX;s0=t.scrollLeft;t.style.scrollSnapType='none';t.style.cursor='grabbing'});
+  addEventListener('pointerup',()=>{if(!down)return;down=false;t.style.scrollSnapType='';t.style.cursor=''});
+  t.addEventListener('pointermove',e=>{if(down)t.scrollLeft=s0-(e.clientX-x0)});
+  if(window.gsap)gsap.from('.rev',{y:40,opacity:0,stagger:.08,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:t,start:'top 85%'}});
+  // drawer links that jump to a section
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-goto]');if(!a)return;e.preventDefault();
+    document.querySelector('[data-dclose]').click();setTimeout(()=>{const el=document.querySelector(a.dataset.goto);el&&el.scrollIntoView({behavior:'smooth'})},500)});
+})();
+</script>
+</body>
+</html>

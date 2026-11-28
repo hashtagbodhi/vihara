@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vihara Studio</title>
+<meta name="description" content="A business you love, that pays for the life you chose. Senior commercial leadership for founders, from Koh Samui, Thailand.">
+<link rel="icon" href="img/favicon.svg">
+<link rel="preload" as="image" href="media/vihara-film-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;1,6..72,200;1,6..72,300;1,6..72,400&family=Figtree:wght@400;500;600&family=Homemade+Apple&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><div class="in"><img src="img/vihara-wordmark-dark.png" alt=""><div class="bar"><i id="lbar"></i></div><span class="pct" id="lpct">0%</span></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header class="hdr" id="hdr">
+  <div class="l">
+    <button class="burger anim" id="openMenu" aria-label="Open menu"><b></b>Menu</button>
+    <span class="sep anim hide-m"></span>
+    <a class="anim hide-m" href="#ways" data-drawer="life">The Life</a>
+    <a class="anim hide-m" href="#ways" data-drawer="business">The Business</a>
+    <a class="anim hide-m" href="#ways" data-drawer="engine">The Engine</a>
+  </div>
+  <a href="#top" class="logo anim" aria-label="Vihara Studio, back to top">
+    <img class="wt" src="img/vihara-wordmark-white.png" alt="Vihara">
+    <img class="dk" src="img/vihara-wordmark-dark.png" alt="" aria-hidden="true">
+  </a>
+  <div class="r">
+    <a class="anim hide-m" href="#" data-drawer="pricing">Pricing</a>
+    <a class="btn-book anim" href="https://wa.me/66815820315?text=Hi%20Steve%2C%20I%27ve%20just%20read%20the%20Vihara%20Studio%20site%20and%20I%27d%20like%20to%20talk." target="_blank" rel="noopener">Message me</a>
+  </div>
+</header>
+
+<!-- MENU -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="shade" data-close></div>
+  <div class="panel" data-lenis-prevent>
+    <button class="x" data-close aria-label="Close menu"></button>
+    <nav>
+      <a href="#" data-drawer="life"><sup>01</sup><span>The Life</span></a>
+      <a href="#" data-drawer="business"><sup>02</sup><span>The Business</span></a>
+      <a href="#" data-drawer="engine"><sup>03</sup><span>The Engine</span></a>
+      <a href="#who"><sup>04</sup><span>Who it's for</span></a>
+      <a href="#" data-drawer="pricing"><sup>05</sup><span>Pricing</span></a>
+      <a href="#" data-drawer="story"><sup>06</sup><span>The Story</span></a>
+      <a href="sanctuary.html"><sup>07</sup><span>Vihara Sanctuary</span></a>
+      <a href="#faq"><sup>08</sup><span>Questions</span></a>
+      <a href="#contact"><sup>09</sup><span>Start here</span></a>
+    </nav>
+    <div class="meta">
+      <span class="eyebrow">Contact</span>
+      <div><a href="mailto:steve@viharastudio.com">steve@viharastudio.com</a><a href="https://wa.me/66815820315" target="_blank" rel="noopener">WhatsApp +66 81 582 0315</a><span>Koh Samui, Thailand · GMT+7</span></div>
+      <span class="eyebrow">Elsewhere</span>
+      <div><a href="https://www.linkedin.com/in/stephenlewin1" target="_blank" rel="noopener">LinkedIn</a><a href="sanctuary.html">Vihara Sanctuary</a></div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+<!-- HERO FILM -->
+<section class="hero" id="hero">
+  <div class="stick">
+    <video id="film" playsinline muted loop preload="none" poster="media/vihara-film-poster.jpg"></video>
+    <div class="shade"></div>
+    <div class="dim" id="heroDim"></div>
+    <p class="caption" aria-live="off"><span id="cap" class="out"></span></p>
+    <div class="scrollcue"><i></i>Scroll</div>
+    <button class="sound" id="sound" aria-pressed="false"><svg class="spk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11.5 5.5a3.5 3.5 0 0 1 0 5M13.5 3.5a6.5 6.5 0 0 1 0 9" opacity=".6"/></svg><span class="bars"><i></i><i></i><i></i></span><span id="soundLabel">Sound on</span></button>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section class="letter" id="letter">
+  <div class="note">
+    <p><span class="w">Vihara began with a simple question,</span><span class="w i1">how do I actually want to live?</span></p>
+    <p><span class="w i2">I chose the life first,</span><span class="w i1">here on Koh Samui,</span><span class="w">then built the business that pays for it.</span></p>
+    <p><span class="w">Now I help founders do the same.</span></p>
+    <div class="sig"><span class="w">Steve<small>Stephen Lewin, founder</small></span></div>
+  </div>
+</section>
+
+<!-- WORLD -->
+<section class="world" id="world">
+  <div class="cols">
+    <div class="col" data-col="a">
+      <figure><img src="img/the-life.jpg" alt="A woman walking through a jungle garden" loading="lazy"></figure>
+      <figure><img src="media/still-hammock.jpg" alt="Resting in a hammock in the jungle" loading="lazy"></figure>
+      <figure><img src="img/founder-thriving.jpg" alt="A founder at ease in her open-air café" loading="lazy"></figure>
+      <figure><img src="media/still-sunset.jpg" alt="Watching the sun go down" loading="lazy"></figure>
+    </div>
+    <div class="col" data-col="b">
+      <figure><img src="img/owner-resort.jpg" alt="A resort owner arranging flowers by the pool" loading="lazy"></figure>
+      <figure><img src="media/still-pool.jpg" alt="Resting in a jungle plunge pool" loading="lazy"></figure>
+      <figure><img src="img/the-business.jpg" alt="Guests dining under a thatched roof" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="stick">
+    <p class="say">
+      <span>A business you love.</span>
+      <span>One that pays for the life you chose.</span>
+      <span><em>Life first. Then the business.</em></span>
+    </p>
+  </div>
+</section>
+
+<!-- HEART & MIND -->
+<section class="sec intro" id="studio">
+  <div class="grid">
+    <h2 class="h-l" data-lines><span class="ln"><span>When heart and</span></span><span class="ln"><span>mind align, <em>the</em></span></span><span class="ln"><span><em>founder and the</em></span></span><span class="ln"><span><em>business thrive</em></span></span></h2>
+    <div class="txt" data-fade>
+      <p class="body">The best businesses start in the heart: work you love, people you care about, a life you actually want. The mind's job is to make it pay. When the two agree, customers feel it. They stay loyal, tell their friends, make you part of their lives. That alignment is your competitive advantage and your passion, in one.</p>
+      <a class="arrow" href="#ways"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>See how it works</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- EXPANDING MEDIA -->
+<section class="expand" id="backwards">
+  <div class="stick">
+    <div class="media"><video data-src="media/loop-pool.mp4" poster="media/still-pool.jpg" muted loop playsinline preload="none"></video></div>
+    <p class="words" data-words>Most people build backwards. They pick a number, then sacrifice their life to hit it. <em>The businesses people love are built the other way round.</em></p>
+  </div>
+</section>
+
+<!-- CARE / ABOUT STEVE -->
+<section class="sec care" id="about">
+  <div class="grid">
+    <figure class="a reveal" data-speed="-6"><img src="media/still-path.jpg" alt="A jungle footpath on Koh Samui" loading="lazy"></figure>
+    <figure class="d reveal" data-speed="8"><img src="img/steve-portrait.jpg" alt="Stephen Lewin, founder of Vihara Studio" loading="lazy"></figure>
+    <div class="c reveal" id="playTestimonial" role="button" tabindex="0" aria-label="Play testimonial from Gil Raymond">
+      <img src="media/testimonial-2-poster.jpg" alt="" loading="lazy" style="object-position:50% 35%">
+      <span class="play"><i><svg width="8" height="10" viewBox="0 0 8 10" fill="currentColor"><path d="M0 0l8 5-8 5z"/></svg></i>Gil Raymond, EasyAsset Group<br>In his words, just over a minute</span>
+    </div>
+    <div class="txt" data-fade>
+      <h2 class="h-m" data-lines><span class="ln"><span>One senior head,</span></span><span class="ln"><span><em>not an agency</em></span></span></h2>
+      <p class="body">Strategy for a global corporate. A venture-backed startup. Interim commercial leadership for growing companies. Then I chose the life, moved to Thailand, and built Vihara Sanctuary from a derelict plot into a profitable jungle spa. You work with me directly, and I take on no more than three businesses at a time, so you get me, not a share of me.</p>
+      <a class="arrow" href="#" data-drawer="story"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>The story so far</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+  <div class="box reveal"><img src="media/still-twilight.jpg" alt="Palm trees at dusk on the coast" loading="lazy" data-parallax>
+    <blockquote data-words><span>“Built from the heart, run on numbers.”</span><em>That was the whole brief.</em><cite>Vihara Sanctuary · Lamai, Koh Samui</cite></blockquote>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="sec who" id="who">
+  <div class="grid">
+    <div class="t" data-fade>
+      <h2 class="h-l" data-lines><span class="ln"><span>Businesses of</span></span><span class="ln"><span>every kind,</span></span><span class="ln"><span><em>built on why</em></span></span></h2>
+      <p class="body">Small and medium businesses of every kind. What you sell matters less than why you built it. You started this because you care about the work, and it shows: the people who find you stay loyal. But too few find you.</p>
+    </div>
+    <a class="card imgcard reveal" href="#" data-drawer="business"><img src="img/owner-resort.jpg" alt="An owner tending her resort" loading="lazy" style="object-position:50% 40%"><span class="ttl">For owners<br><em>ready to grow</em></span><span class="lab"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i>Start with The Business or The Engine</span></a>
+    <figure class="s reveal" data-speed="10"><img src="media/still-canoe.jpg" alt="The bow of a boat on still water" loading="lazy"></figure>
+    <a class="big imgcard reveal" href="#" data-drawer="life"><img src="img/breakout-leaving.jpg" alt="A woman leaving her corporate job with a box of belongings" loading="lazy"><span class="ttl">For people<br><em>ready to break out</em></span><span class="lab"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i>Start with The Life</span></a>
+  </div>
+</section>
+
+<!-- WAYS -->
+<section class="sec ways" id="ways">
+  <div class="grid">
+    <div class="head" data-fade>
+      <h2 class="h-l" data-lines><span class="ln"><span>Three ways</span></span><span class="ln"><span>to <em>work</em></span></span><span class="ln"><span><em>together</em></span></span></h2>
+      <p class="body">Start wherever you are. Take one, two or all three. Delivered by one executive leader, working directly with you, with an AI team built to do the legwork of a whole department.</p>
+      <a class="arrow" href="#" data-drawer="pricing"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>What does it cost?</span></a>
+    </div>
+    <div class="cards">
+      <button class="way reveal" data-drawer="life"><img src="img/the-life.jpg" alt="" loading="lazy"><span class="n"><small>01</small>The Life</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="business"><img src="img/the-business.jpg" alt="" loading="lazy"><span class="n"><small>02</small>The Business</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="engine"><img src="img/the-engine.jpg" alt="" loading="lazy"><span class="n"><small>03</small>The Engine</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+      <button class="way reveal" data-drawer="compare"><img src="img/founder-thriving.jpg" alt="" loading="lazy"><span class="n"><small>Why this</small>Not an agency</span><span class="more"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- FLAGSHIP -->
+<section class="sec flag" id="flagship">
+  <div class="grid">
+    <h2 class="h-l head" data-lines><span class="ln"><span>What it looks like</span></span><span class="ln"><span><em>when it's working</em></span></span></h2>
+    <div class="txt" data-fade>
+      <p class="body">Vihara Sanctuary: a jungle day spa in Lamai, Koh Samui, designed first around the life we wanted to live, then built into a business that pays for it. Positioned as the island's most peaceful place to reset, and recommended by AI search assistants.</p>
+      <a class="arrow" href="sanctuary.html"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Step inside Vihara Sanctuary</span></a>
+    </div>
+    <article class="ev feat">
+      <a href="sanctuary.html"><div class="im reveal"><span class="tag">The flagship</span><video data-src="media/vihara-reel.mp4" poster="media/vihara-poster.jpg" muted loop playsinline preload="none"></video></div></a>
+      <p class="date"><span>Opened Feb 2026</span><span>·</span><span>Lamai, Koh Samui</span></p>
+      <h3>Vihara Sanctuary, from a derelict plot to the island's quietest reset</h3>
+      <a class="arrow" href="sanctuary.html"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Read more</span></a>
+    </article>
+    <div class="list">
+      <article class="ev"><div class="im reveal"><span class="tag">The Business</span><img src="media/still-incense.jpg" alt="" loading="lazy"></div><p class="date"><span>Feb 2026</span><span>–</span><span>Aug 2026</span></p><h3>Broke even in the first six months</h3><a class="arrow" href="#" data-drawer="business"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Read more</span></a></article>
+      <article class="ev"><div class="im reveal"><span class="tag">The Engine</span><img src="media/still-villas.jpg" alt="" loading="lazy"></div><p class="date"><span>Month 7</span></p><h3>28% operating profit, without paid ads</h3><a class="arrow" href="#" data-drawer="engine"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Read more</span></a></article>
+      <article class="ev"><div class="im reveal"><span class="tag">The Life</span><img src="media/still-leaves.jpg" alt="" loading="lazy"></div><p class="date"><span>First 6 months</span></p><h3>150+ five-star reviews and top three on Google Maps</h3><a class="arrow" href="#" data-drawer="life"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg><svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 5h8M5.5 1.5 9 5 5.5 8.5"/></svg></i><span>Read more</span></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq">
+  <div class="grid">
+    <h2 class="h-l head" data-lines><span class="ln"><span>Questions,</span></span><span class="ln"><span><em>answered</em></span></span></h2>
+    <div class="list" data-fade>
+      <div class="qa"><button>Where are you, and does it matter?<i></i></button><div class="a"><p>Koh Samui, Thailand, with clients in the UK, Europe, North America and Australia. Everything runs on video calls and shared workspaces. The time difference means I'm often working while you sleep, which clients tend to like.</p></div></div>
+      <div class="qa"><button>What do the AI systems actually do?<i></i></button><div class="a"><p>I set the direction, make the judgement calls, write the strategy and own every decision. The team does the legwork, fast and in volume: research, first drafts, number-crunching, content, reporting. That team is a set of AI systems I've built around how I work, so you get a director's thinking and a team's output without paying for either headcount.</p></div></div>
+      <div class="qa"><button>Do you only work with hospitality?<i></i></button><div class="a"><p>No. Resorts, restaurants, studios, agencies, software, trades. I've worked in energy, construction, luxury retail, fintech and hospitality; what you sell matters less than what you built it for.</p></div></div>
+      <div class="qa"><button>Do I have to take all three?<i></i></button><div class="a"><p>No. Most owners start with The Business or The Engine. Most people breaking out start with The Life. We'll work out the right entry point on the first call.</p></div></div>
+      <div class="qa"><button>How soon can we start?<i></i></button><div class="a"><p>Usually within two weeks of our first call. I take on no more than three businesses at a time, so if I'm full I'll tell you when the next place opens rather than squeeze you in.</p></div></div>
+      <div class="qa"><button>Am I dependent on you after The Engine?<i></i></button><div class="a"><p>No. Everything is built in accounts you own. Some owners keep me on to run it, some take it in-house. Give 30 days' notice and I use that time to train you or your team to run it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <div class="stick">
+    <div class="media"><video data-src="media/loop-aerial.mp4" poster="media/still-aerial.jpg" muted loop playsinline preload="none"></video></div>
+    <div class="in">
+      <h2>Thirty minutes. No pitch.<br><em>No deck. Just a conversation.</em></h2>
+      <a class="btn" href="https://wa.me/66815820315?text=Hi%20Steve%2C%20I%27ve%20just%20read%20the%20Vihara%20Studio%20site%20and%20I%27d%20like%20to%20talk." target="_blank" rel="noopener">Message me on WhatsApp</a>
+      <small>I'll reply myself, usually the same day. If I'm not the right person, I'll say so.</small>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="foot" id="foot">
+  <div class="site">
+    <div class="col-a">
+      <span class="eyebrow">Sitemap</span>
+      <div class="sm">
+        <a href="#" data-drawer="life"><sup>01</sup><span>The Life</span></a>
+        <a href="#" data-drawer="business"><sup>02</sup><span>The Business</span></a>
+        <a href="#" data-drawer="engine"><sup>03</sup><span>The Engine</span></a>
+        <a href="#" data-drawer="pricing"><sup>04</sup><span>Pricing</span></a>
+        <a href="#who"><sup>05</sup><span>Who it's for</span></a>
+        <a href="#" data-drawer="story"><sup>06</sup><span>The Story</span></a>
+        <a href="sanctuary.html"><sup>07</sup><span>Sanctuary</span></a>
+        <a href="#faq"><sup>08</sup><span>Questions</span></a>
+      </div>
+      <hr>
+      <div class="ct">
+        <div><span class="eyebrow">Contact</span><a href="mailto:steve@viharastudio.com">steve@viharastudio.com</a><a href="https://wa.me/66815820315" target="_blank" rel="noopener">+66 81 582 0315</a><span>Koh Samui, GMT+7</span></div>
+        <div><span class="eyebrow">Elsewhere</span><a href="https://www.linkedin.com/in/stephenlewin1" target="_blank" rel="noopener">LinkedIn</a><a href="sanctuary.html">Vihara Sanctuary</a></div>
+      </div>
+    </div>
+    <div class="mark">
+      <p>Part of the Vihara family, Koh Samui.</p>
+      <img src="img/vihara-wordmark-dark.png" alt="Vihara" loading="lazy">
+    </div>
+  </div>
+  <div class="bot"><a href="https://viharastudio.com/" target="_blank" rel="noopener">Terms &amp; Privacy</a><span>© 2026 Vihara Co., Ltd.</span></div>
+</footer>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="shade" data-dclose></div>
+  <div class="panel" role="dialog" aria-modal="true" data-lenis-prevent>
+    <div class="top"><span id="dLabel">What you get</span><button data-dclose>Close ×</button></div>
+    <div class="inner" id="dBody"></div>
+  </div>
+</div>
+
+<!-- VIDEO MODAL -->
+<div class="vmodal" id="vmodal"><button class="close" id="vclose">Close ×</button><video id="vplayer" controls playsinline preload="none" poster="media/testimonial-2-poster.jpg" src="media/testimonial-2.mp4"></video></div>
+
+<template id="t-life">
+  <div class="hero-img"><img src="img/the-life.jpg" alt=""></div>
+  <h3>The <em>Life</em></h3>
+  <h4>What we do</h4>
+  <p>Most people think they know what they want. Usually it's goals driven by the need for approval, by what's expected of them, by fear. Rarely is it what the heart truly wants. My job is to go deep with you and uncover what your heart already knows. Then we get precise: where you live, how you work, who you serve, what you earn.</p>
+  <h4>What you walk away with</h4>
+  <ul><li>A written Life Blueprint: one page, in your words, that every later business decision is checked against.</li><li>A clear decision on what the business must be, and must not be, to serve it.</li><li>A quieter mind about the things that were driving you and weren't yours.</li><li>If you're breaking out: an exit plan with a date, and a first pass at what you'll build.</li></ul>
+  <h4>How it runs</h4>
+  <p>Sessions of 90 minutes by video, a week apart. Four to start; more if the work needs it. Between sessions I test what you've said against your real numbers and your real life, and draft the blueprint.</p>
+  <h4>Your time</h4><p>About two hours a week. The rest of the hours are mine.</p>
+  <a class="dcta" href="https://wa.me/66815820315" target="_blank" rel="noopener">Message me on WhatsApp</a>
+</template>
+<template id="t-business">
+  <div class="hero-img"><img src="img/the-business.jpg" alt=""></div>
+  <h3>The <em>Business</em></h3>
+  <h4>What we do</h4>
+  <p>Shape and sharpen your proposition until people understand it, want it and pay for it. Who it's for, what you're selling, how it's described, what it costs. For an existing business, we start from your customers and your numbers. For a new one, we start from the blueprint.</p>
+  <h4>What you walk away with</h4>
+  <ul><li>Your positioning: who it's for, what it is, why it's different.</li><li>Your story: the narrative that runs through the website, the sales conversation and every post.</li><li>Your offer and pricing: what you sell, how it's packaged, what it costs and why.</li><li>A one-page go-to-market plan: which channels, in which order, what to build first.</li></ul>
+  <h4>How it runs</h4><p>Three to four weeks. A kick-off, two working sessions, and a final walk-through of the finished documents.</p>
+  <h4>Your time</h4><p>About three hours a week, more in the first week.</p>
+  <a class="dcta" href="https://wa.me/66815820315" target="_blank" rel="noopener">Message me on WhatsApp</a>
+</template>
+<template id="t-engine">
+  <div class="hero-img"><img src="img/the-engine.jpg" alt=""></div>
+  <h3>The <em>Engine</em></h3>
+  <h4>What we do</h4>
+  <p>Build the sales and marketing engine that turns the proposition into customers, run it until it's working, then either keep running it or hand you the keys.</p>
+  <h4>What you walk away with</h4>
+  <ul><li>A live website that converts visitors into enquiries or bookings.</li><li>The two or three channels that matter for your business, set up and working.</li><li>An inbound funnel: how someone finds you, what they see, how they book.</li><li>A sales process you can run yourself: the call, the proposal, the follow-up.</li><li>Tracking, so we both know what's working.</li></ul>
+  <h4>How it runs</h4><p>Six to eight weeks to build, with a weekly session. Then month by month I run it, report what happened, and improve it.</p>
+  <h4>Your time</h4><p>About two hours a week during the build, under an hour a week while I run it.</p>
+  <a class="dcta" href="https://wa.me/66815820315" target="_blank" rel="noopener">Message me on WhatsApp</a>
+</template>
+<template id="t-pricing">
+  <div class="hero-img"><img src="media/still-incense.jpg" alt=""></div>
+  <h3>What it <em>costs</em></h3>
+  <div class="price"><span>The Life</span><b>from $2,500</b><small>Four sessions to start, then as the work needs.</small></div>
+  <div class="price"><span>The Business</span><b>from $7,500</b><small>A fixed-fee sprint, three to four weeks.</small></div>
+  <div class="price"><span>The Engine</span><b>from $12,000</b><small>To build, in six to eight weeks. Then from $4,500 a month to run.</small></div>
+  <h4>Fixed fees are fixed</h4>
+  <p>Never by the hour. If the work takes longer than I quoted, I keep going until it's done. No surprise invoices. All prices in US dollars; after our first call I'll send a quotation with the scope, the figure and the payment dates.</p>
+  <a class="dcta" href="https://wa.me/66815820315" target="_blank" rel="noopener">Message me on WhatsApp</a>
+</template>
+<template id="t-story">
+  <div class="hero-img"><img src="img/steve-portrait.jpg" alt="" style="object-position:50% 25%"></div>
+  <h3>The story <em>so far</em></h3>
+  <div class="tl"><span>2025–</span><div><b>Founder, Vihara Sanctuary</b>Built from a derelict property. Broke even in 6 months, 28% operating profit by month 7.</div></div>
+  <div class="tl"><span>2025</span><div><b>Founder, Men's Circle Koh Samui</b>A community of 150 men meeting weekly, which grew into retreats and one-to-one coaching.</div></div>
+  <div class="tl"><span>2024–25</span><div><b>Interim CCO, Pitchflix</b>40% reply rate and 20% discovery-call conversion on outbound.</div></div>
+  <div class="tl"><span>2024</span><div><b>Interim CMO, Yokahu</b>Automated investor pipeline supporting a $1M seed round.</div></div>
+  <div class="tl"><span>2024</span><div><b>Interim CCO, DotFrames</b>Commercial turnaround to first revenue; clients including Ladurée.</div></div>
+  <div class="tl"><span>2020–23</span><div><b>Founder &amp; CEO, GetMyEquipment</b>VC-backed marketplace. £0 to $1.3M a year in 6 months.</div></div>
+  <div class="tl"><span>2016–20</span><div><b>Head of Strategy, TechnipFMC</b>Advising the executive committee on market entry and revenue.</div></div>
+  <h4>Education</h4><p>MBA, Alliance Manchester Business School. BEng Aerospace Engineering, University of Manchester.</p>
+</template>
+<template id="t-compare">
+  <div class="hero-img"><img src="img/founder-thriving.jpg" alt=""></div>
+  <h3>Why this, and <em>not the usual</em></h3>
+  <h4>A senior marketing executive</h4><p>A serious salary, and they'll still need a team to carry out the work. Here you get the same level of thinking for a fraction of the cost, with the execution included.</p>
+  <h4>An agency</h4><p>Usually an account manager and a team shared with other clients. Here you work directly with a founder who has built businesses from zero.</p>
+  <h4>A coach, or a consultant</h4><p>A coach helps with the life; a consultant builds the business. Finding both in one person, who has lived both, is rare.</p>
+  <h4>The trade-off, plainly</h4><p>This isn't the cheapest option and it isn't the biggest team. If you want scale and headcount, an agency is the right call. If you want someone to think it through with you and then build it, this is.</p>
+  <a class="dcta" href="https://wa.me/66815820315" target="_blank" rel="noopener">Message me on WhatsApp</a>
+</template>
+
+<script src="https://unpkg.com/lenis@1.3.19/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>window.VIHARA={film:{large:"media/vihara-film-1080.mp4",small:"media/vihara-film-720.mp4",poster:"media/vihara-film-poster.jpg"},
+cues:[[2,6.2,"I remember the day I chose the life first."],[7.2,11.6,"Somewhere slower. Somewhere quieter."],[12.6,17,"Koh Samui, Thailand."],[18,23,"A jungle, a derelict plot, and an idea."],[24.4,29.6,"Build the business around the life, not the other way round."],[31,36,"Work you love. People you care about."],[37.4,42.6,"A place people come back to, just to breathe."],[44,49.4,"Built from the heart. Run on numbers."],[51.5,57.5,"This is Vihara."]],
+labels:{life:"What you get",business:"What you get",engine:"What you get",pricing:"Pricing",story:"Stephen Lewin",compare:"The buying decision"}};</script>
+<script src="assets/site.js"></script>
+</body>
+</html>
